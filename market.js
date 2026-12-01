@@ -185,7 +185,7 @@
 
                     // Redirect to withdrawal page
                     window.location.href =
-                        `https://tharahuokaing.github.io/bank_withdrawal2/?asset=${encodeURIComponent(coinSymbol)}`;
+                        `https://tharahuokaing.github.io/crypto_bank_withdrawal2/?asset=${encodeURIComponent(coinSymbol)}`;
                 }
             });
         });
