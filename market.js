@@ -179,13 +179,13 @@
 
                     // Redirect to deposit page
                     window.location.href =
-                        `https://tharahuokaing.github.io/deposit/?asset=${encodeURIComponent(coinSymbol)}`;
+                        `https://tharahuokaing.github.io/bank_deposit2/?asset=${encodeURIComponent(coinSymbol)}`;
 
                 } else if (actionType === "sell") {
 
                     // Redirect to withdrawal page
                     window.location.href =
-                        `https://tharahuokaing.github.io/withdrawal/?asset=${encodeURIComponent(coinSymbol)}`;
+                        `https://tharahuokaing.github.io/bank_withdrawal2/?asset=${encodeURIComponent(coinSymbol)}`;
                 }
             });
         });
